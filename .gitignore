@@ -8,3 +8,46 @@
 __pycache__/
 *.pyc
 
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Test coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+
+# Logs and environment
+*.log
+*.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
