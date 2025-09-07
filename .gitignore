@@ -3,3 +3,8 @@
 /Lib
 /Include
 /Scripts
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
